@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "DOCX Scholar",
+  "version": "0.1.3",
+  "description": "在 Zotero 标签页中阅读 DOCX，并通过 DOI 或 Crossref 自动整理论文信息。",
+  "author": "DOCX Scholar Contributors",
+  "applications": {
+    "zotero": {
+      "id": "docx-scholar@local.dev",
+      "update_url": "https://docx-scholar.invalid/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}

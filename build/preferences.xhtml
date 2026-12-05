@@ -1,0 +1,23 @@
+<vbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+      xmlns:html="http://www.w3.org/1999/xhtml">
+  <groupbox>
+    <label><html:h2>DOCX Scholar</html:h2></label>
+    <html:label>
+      <html:input type="checkbox" preference="extensions.zotero.docxscholar.autoRetrieve"/>
+      新加入的独立 DOCX 自动检索论文信息
+    </html:label>
+    <html:label>
+      <html:input type="checkbox" preference="extensions.zotero.docxscholar.renameFiles"/>
+      识别后按父条目元数据重命名 DOCX 文件
+    </html:label>
+    <html:label>
+      Crossref 联系邮箱（可选，用于 Crossref 礼貌访问策略）
+      <html:input type="email" preference="extensions.zotero.docxscholar.crossrefEmail" placeholder="name@example.com"/>
+    </html:label>
+    <html:label>
+      标题匹配最低相似度（0.70–0.99）
+      <html:input type="text" preference="extensions.zotero.docxscholar.minimumTitleScore"/>
+    </html:label>
+    <html:p>仅标题检索使用此阈值；自动识别会采用更严格的阈值。修改后立即生效。</html:p>
+  </groupbox>
+</vbox>
