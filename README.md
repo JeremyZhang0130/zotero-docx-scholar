@@ -1,6 +1,6 @@
 # DOCX Scholar
 
-适用于 Zotero 7–10 的 DOCX 阅读与论文信息整理插件原型（已适配本机 Zotero 10.0.10）。
+适用于 Zotero 7–10 的 DOCX 阅读与论文信息整理插件原型（已适配Zotero 10.0.10）。
 
 ## 功能
 
