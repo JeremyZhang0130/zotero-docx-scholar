@@ -1,0 +1,117 @@
+.docx-scholar-root {
+  --docx-border: #d4d4d4;
+  --docx-text: #252525;
+  --docx-background: #f3f3f3;
+  --docx-panel: #fff;
+  --docx-button-hover: #edf3fb;
+  --docx-muted: #5b626b;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  color: var(--docx-text);
+  background: var(--docx-background);
+  font-family: system-ui, sans-serif;
+}
+
+.docx-scholar-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 7px 14px;
+  border-bottom: 1px solid var(--docx-border);
+  background: var(--docx-panel);
+}
+
+.docx-scholar-title {
+  max-width: 42vw;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.docx-scholar-spacer { flex: 1; }
+
+.docx-scholar-button {
+  padding: 5px 10px;
+  border: 1px solid var(--docx-border);
+  border-radius: 5px;
+  color: inherit;
+  background: var(--docx-panel);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.docx-scholar-button:hover { background: var(--docx-button-hover); }
+.docx-scholar-button:disabled { cursor: wait; opacity: 0.55; }
+.docx-scholar-button.primary { border-color: #7599c7; }
+
+.docx-scholar-status {
+  min-height: 28px;
+  padding: 6px 16px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--docx-border);
+  color: var(--docx-muted);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.docx-scholar-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 28px 20px 60px;
+}
+
+.docx-scholar-document {
+  box-sizing: border-box;
+  width: min(860px, 100%);
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 56px 64px;
+  border: 1px solid var(--docx-border);
+  border-radius: 3px;
+  color: #252525;
+  background: #fff;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 10%);
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-color-scheme: dark) {
+  .docx-scholar-root {
+    --docx-border: #4b4d50;
+    --docx-text: #e5e5e5;
+    --docx-background: #202224;
+    --docx-panel: #292b2e;
+    --docx-button-hover: #41454a;
+    --docx-muted: #b5bac1;
+  }
+}
+
+.docx-scholar-document h1,
+.docx-scholar-document h2,
+.docx-scholar-document h3 { line-height: 1.35; }
+.docx-scholar-document h1 { font-size: 1.65em; text-align: center; }
+.docx-scholar-document h2 { font-size: 1.3em; }
+.docx-scholar-document h3 { font-size: 1.12em; }
+.docx-scholar-document img { max-width: 100%; height: auto; }
+.docx-scholar-document table { width: 100%; border-collapse: collapse; }
+.docx-scholar-document td,
+.docx-scholar-document th { padding: 5px; border: 1px solid #aaa; }
+.docx-scholar-document a { color: #175a9c; }
+.docx-scholar-document pre { overflow: auto; white-space: pre-wrap; }
+
+@media (max-width: 760px) {
+  .docx-scholar-title { display: none; }
+  .docx-scholar-toolbar { flex-wrap: wrap; }
+  .docx-scholar-document { padding: 30px 24px; }
+}
